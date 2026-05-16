@@ -1,0 +1,2 @@
+# qlinico-landing
+Landing Page 
